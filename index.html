@@ -3,50 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CCTV Playback Props</title>
-<style>
-:root{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:#16181c;color:#eceff3;font:16px/1.5 -apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif}
-main{max-width:1240px;margin:0 auto;padding:clamp(28px,5vw,64px) max(4vw,16px)}
-h1{margin:0 0 6px;font-size:clamp(30px,4vw,44px);line-height:1.05;font-weight:700;letter-spacing:-.01em}
-.sub{margin:0 0 36px;color:#9aa3ad;font-size:17px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
-a.card{display:flex;flex-direction:column;background:#20242a;border:1px solid #2d333b;border-radius:10px;overflow:hidden;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
-a.card:hover,a.card:focus-visible{border-color:#29a8e0;transform:translateY(-2px);outline:none}
-.shot{aspect-ratio:16/10;background:#000;overflow:hidden}
-.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-.txt{padding:18px 20px 20px;display:grid;gap:6px}
-.tag{font-size:13px;color:#29a8e0;font-weight:700}
-.txt h2{margin:0;font-size:22px;line-height:1.2}
-.txt p{margin:0;color:#aab2bb;font-size:15px}
-.go{margin-top:8px;font-weight:600;color:#fff}
-footer{margin-top:40px;color:#6f7782;font-size:14px}
-@media (prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
-</style>
+<title>Security Cam Playback</title>
+<style>body{font:18px/1.7 Arial,sans-serif;margin:40px}</style>
 </head>
 <body>
-<main>
-  <h1>CCTV playback props</h1>
-  <p class="sub">Pick the screen to put on the device. Each one opens full size; double-click (or tap once on iPad) for full screen.</p>
-  <div class="grid">
-    <a class="card" href="ipad/">
-      <div class="shot"><img src="shots/ipad.jpg" alt="Two-camera playback screen on iPad"></div>
-      <div class="txt"><span class="tag">V1 · iPad</span><h2>Multi-camera playback</h2>
-        <p>Two live car-port feeds side by side, ticking timecode, timeline with detections.</p><span class="go">Open →</span></div>
-    </a>
-    <a class="card" href="desktop/">
-      <div class="shot"><img src="shots/desktop.jpg" alt="Single-camera security app on a laptop desktop"></div>
-      <div class="txt"><span class="tag">V2 · Laptop</span><h2>Mostofi House security app</h2>
-        <p>One video player, camera list and calendar. Real Car Port 1 &amp; 2 footage, Dec 11 2026 07:33.</p><span class="go">Open →</span></div>
-    </a>
-    <a class="card" href="finder/">
-      <div class="shot"><img src="shots/finder.jpg" alt="File browser with twelve CCTV video thumbnails"></div>
-      <div class="txt"><span class="tag">V3 · Laptop</span><h2>Neighbourhood CCTV folder</h2>
-        <p>Twelve clips in a file browser. Space plays the selected one, then each next clip in turn.</p><span class="go">Open →</span></div>
-    </a>
-  </div>
-  <footer>Keys — V2: Space play/pause, ←/→ camera, R reset. V3: Space play/pause, arrows select, Esc close, R reset.</footer>
-</main>
+<ul>
+<li><a href="ipad/">iPad - Multi-Camera Playback</a></li>
+<li><a href="desktop/">Laptop - Mostofi House Cameras</a></li>
+<li><a href="finder/">Laptop - Neighbourhood CCTV Folder</a></li>
+</ul>
 </body>
 </html>
