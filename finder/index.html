@@ -90,7 +90,7 @@ html,body{margin:0;height:100%;width:100%;position:fixed;inset:0;background:#111
       <div class="addr"><svg width="22" height="18" viewBox="0 0 26 22"><path d="M1 3h8l3 3h13v15H1z" fill="#c9a548"/></svg>CCTV_EXPORT (E:) <i>&rsaquo;</i> Neighbourhood CCTV</div>
       <div class="srch">Search Neighbourhood CCTV</div></div>
     <div id="grid"></div>
-    <div id="status"><span>12 items</span><span>41.6 GB free</span></div>
+    <div id="status"><span>3 items</span><span>41.6 GB free</span></div>
   </div>
 
   <div id="pv" class="win hide">
@@ -106,18 +106,9 @@ html,body{margin:0;height:100%;width:100%;position:fixed;inset:0;background:#111
 {
 // The clip list. Swap src (and thumb) for the real footage when it arrives; order here is play order.
 const FILES=[
- ['1418 Larchmont Ave - Driveway','../media/carport1.mp4','thumbs/01.jpg'],
- ['1426 Larchmont Ave - Side Gate','../media/carport2.mp4','thumbs/02.jpg'],
- ['1437 Larchmont Ave - Porch','../media/carport1.mp4','thumbs/03.jpg'],
- ['287 Fenwick St - Parkade P1','../media/carport2.mp4','thumbs/04.jpg'],
- ['Fenwick St & Orchard Rd - Crosswalk','../media/carport1.mp4','thumbs/05.jpg'],
- ['3150 Orchard Rd - Back Lane','../media/carport2.mp4','thumbs/06.jpg'],
- ['92 Halden Cres - Doorbell','../media/carport1.mp4','thumbs/07.jpg'],
- ['118 Halden Cres - Garage','../media/carport2.mp4','thumbs/08.jpg'],
- ['604 Marrow Lane - Shop Front','../media/carport1.mp4','thumbs/09.jpg'],
- ['2219 Kestrel Dr - Driveway','../media/carport2.mp4','thumbs/10.jpg'],
- ['75 Brannick Way - Gate','../media/carport1.mp4','thumbs/11.jpg'],
- ['1190 Tolliver St - Rear Lot','../media/carport2.mp4','thumbs/12.jpg']
+ ['287 Fenwick St - Street Entrance','videos/fenwick-street-entrance.mp4','thumbs/fenwick-street-entrance.jpg'],
+ ['287 Fenwick St - Parkade P1','videos/fenwick-parkade-p1.mp4','thumbs/fenwick-parkade-p1.jpg'],
+ ['287 Fenwick St - Rooftop & Hallway','videos/fenwick-rooftop-hallway.mp4','thumbs/fenwick-rooftop-hallway.jpg']
 ].map(([n,src,th])=>({n:n+'.mp4',src,th}));
 const W=2880,H=1620,COLS=4;
 const $=s=>document.querySelector(s);
