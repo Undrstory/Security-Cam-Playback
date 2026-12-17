@@ -8,7 +8,7 @@
 /* VOICE: an ordinary laptop desktop, plain and believable, a film prop
    IDEA: a file browser holding exported CCTV clips, played back one after another
    PICTURE: a 4x3 grid of video thumbnails; a simple viewer window that plays them in turn
-   COLOUR and TYPE: dark desktop, dark, slightly dated file-explorer chrome, one blue selection colour; system sans
+   COLOUR and TYPE: dark desktop, light, slightly dated file-explorer chrome, one blue selection colour; system sans
    LAYOUT: fixed 2880x1620 (16:9 laptop) stage scaled to fit */
 html,body{margin:0;height:100%;width:100%;position:fixed;inset:0;background:#111;overflow:hidden;-webkit-user-select:none;user-select:none;overscroll-behavior:none}
 *{box-sizing:border-box}
@@ -21,11 +21,11 @@ html,body{margin:0;height:100%;width:100%;position:fixed;inset:0;background:#111
 .dico{position:absolute;width:170px;text-align:center;cursor:pointer;font:500 21px/1.25 -apple-system,"Helvetica Neue",Arial,sans-serif;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.8)}
 .dico svg{display:block;margin:0 auto 8px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))}
 .dico.on span{background:#2f63d6;border-radius:4px;padding:1px 6px}
-/* shared window chrome: dark, flat, older */
-.win{position:absolute;background:#1b1b1b;border:1px solid #4a4a4a;box-shadow:0 18px 50px rgba(0,0,0,.55);overflow:hidden;font-family:Tahoma,Verdana,"Segoe UI",Arial,sans-serif;color:#d6d6d6}
+/* shared window chrome: light, flat, older */
+.win{position:absolute;background:#fff;border:1px solid #8c8c8c;box-shadow:0 18px 50px rgba(0,0,0,.45);overflow:hidden;font-family:Tahoma,Verdana,"Segoe UI",Arial,sans-serif;color:#222}
 .win.hide{display:none}
-.tbar{position:absolute;left:0;top:0;right:0;height:40px;background:#2d2d2d;border-bottom:1px solid #111}
-.tbar .tt{position:absolute;left:112px;right:20px;top:0;font:400 19px/40px Tahoma,Verdana,Arial,sans-serif;color:#cfcfcf;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tbar{position:absolute;left:0;top:0;right:0;height:40px;background:#e6e6e6;border-bottom:1px solid #b4b4b4}
+.tbar .tt{position:absolute;left:112px;right:20px;top:0;font:400 19px/40px Tahoma,Verdana,Arial,sans-serif;color:#333;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lights{position:absolute;left:12px;top:10px;display:flex;gap:6px}
 .lights i{width:20px;height:20px;cursor:pointer;position:relative;display:block}
 .lights i::after{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:700 15px/20px Arial,sans-serif;color:rgba(0,0,0,.6)}
@@ -35,32 +35,32 @@ html,body{margin:0;height:100%;width:100%;position:fixed;inset:0;background:#111
 /* file explorer */
 #fw{left:404px;top:262px;width:1952px;height:1136px}
 #fw.max{left:0;top:47px;width:2880px;height:1573px}
-#mbar{position:absolute;left:0;right:0;top:40px;height:32px;background:#242424;border-bottom:1px solid #333;display:flex;gap:26px;padding:0 16px;font-size:18px;line-height:32px;color:#bdbdbd}
-#tool{position:absolute;left:0;right:0;top:72px;height:54px;background:#242424;border-bottom:1px solid #3a3a3a;display:flex;align-items:center;gap:8px;padding:0 12px}
-#tool .b{width:38px;height:34px;border:1px solid #474747;background:#2f2f2f;color:#bdbdbd;display:flex;align-items:center;justify-content:center;font-size:24px}
-#tool .b.dim{color:#666}
-#tool .addr{flex:1;height:34px;border:1px solid #474747;background:#151515;display:flex;align-items:center;gap:10px;padding:0 10px;font-size:18px;color:#d0d0d0;margin-left:6px}
-#tool .addr i{font-style:normal;color:#777}
-#tool .srch{width:330px;height:34px;border:1px solid #474747;background:#151515;display:flex;align-items:center;padding:0 10px;color:#777;font-size:17px}
-#grid{position:absolute;left:0;right:0;top:126px;bottom:30px;background:#1b1b1b;padding:46px 40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:250px;row-gap:34px;align-content:start}
+#mbar{position:absolute;left:0;right:0;top:40px;height:32px;background:#f3f3f3;border-bottom:1px solid #d9d9d9;display:flex;gap:26px;padding:0 16px;font-size:18px;line-height:32px;color:#333}
+#tool{position:absolute;left:0;right:0;top:72px;height:54px;background:#f3f3f3;border-bottom:1px solid #cfcfcf;display:flex;align-items:center;gap:8px;padding:0 12px}
+#tool .b{width:38px;height:34px;border:1px solid #b9b9b9;background:#fbfbfb;color:#444;display:flex;align-items:center;justify-content:center;font-size:24px}
+#tool .b.dim{color:#b0b0b0}
+#tool .addr{flex:1;height:34px;border:1px solid #b9b9b9;background:#fff;display:flex;align-items:center;gap:10px;padding:0 10px;font-size:18px;color:#222;margin-left:6px}
+#tool .addr i{font-style:normal;color:#888}
+#tool .srch{width:330px;height:34px;border:1px solid #b9b9b9;background:#fff;display:flex;align-items:center;padding:0 10px;color:#999;font-size:17px}
+#grid{position:absolute;left:0;right:0;top:126px;bottom:30px;background:#fff;padding:46px 40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:250px;row-gap:34px;align-content:start}
 .cell{display:flex;flex-direction:column;align-items:center;cursor:default}
 .thw{width:332px;height:196px;display:flex;align-items:center;justify-content:center;border:1px solid transparent}
-.thw img{width:304px;height:171px;object-fit:cover;display:block;border:1px solid #000;outline:1px solid #3c3c3c;background:#000}
-.lab{margin-top:8px;max-width:330px;text-align:center;font-size:18px;line-height:1.3;color:#d2d2d2}
+.thw img{width:304px;height:171px;object-fit:cover;display:block;border:1px solid #9a9a9a;background:#000}
+.lab{margin-top:8px;max-width:330px;text-align:center;font-size:18px;line-height:1.3;color:#222}
 .lab span{padding:1px 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.cell.sel .thw{background:#2e3644;border-color:#56719e}
-.cell.sel .lab span{background:#2b5797;color:#fff}
-#status{position:absolute;left:0;right:0;bottom:0;height:30px;background:#242424;border-top:1px solid #3a3a3a;display:flex;justify-content:space-between;padding:0 14px;font-size:17px;line-height:29px;color:#9a9a9a}
+.cell.sel .thw{background:#d5e6f7;border-color:#8fb8e3}
+.cell.sel .lab span{background:#3a73c4;color:#fff}
+#status{position:absolute;left:0;right:0;bottom:0;height:30px;background:#f0f0f0;border-top:1px solid #cfcfcf;display:flex;justify-content:space-between;padding:0 14px;font-size:17px;line-height:29px;color:#555}
 /* viewer */
 #pv{left:540px;top:252px;width:1760px;height:1086px;background:#000}
 #pv.max{left:0;top:47px;width:2880px;height:1573px}
 #vbox{position:absolute;left:0;right:0;top:40px;bottom:52px;background:#000}
 #vbox video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
-#ctl{position:absolute;left:0;right:0;bottom:-52px;height:52px;background:#262626;border-top:1px solid #3a3a3a;display:flex;align-items:center;gap:16px;padding:0 16px;color:#cfcfcf;font-size:17px;font-variant-numeric:tabular-nums}
-#ctl .pp{width:40px;height:34px;border:1px solid #474747;background:#2f2f2f;display:flex;align-items:center;justify-content:center;cursor:pointer}
-#bar{flex:1;height:10px;background:#111;border:1px solid #474747;position:relative;cursor:pointer}
-#bar i{position:absolute;left:0;top:0;bottom:0;background:#5a7fb8}
-#bar b{position:absolute;top:-6px;width:10px;height:20px;margin-left:-5px;background:#bdbdbd;border:1px solid #333}
+#ctl{position:absolute;left:0;right:0;bottom:-52px;height:52px;background:#f0f0f0;border-top:1px solid #cfcfcf;display:flex;align-items:center;gap:16px;padding:0 16px;color:#333;font-size:17px;font-variant-numeric:tabular-nums}
+#ctl .pp{width:40px;height:34px;border:1px solid #b9b9b9;background:#fbfbfb;display:flex;align-items:center;justify-content:center;cursor:pointer}
+#bar{flex:1;height:10px;background:#e2e2e2;border:1px solid #b9b9b9;position:relative;cursor:pointer}
+#bar i{position:absolute;left:0;top:0;bottom:0;background:#3a73c4}
+#bar b{position:absolute;top:-6px;width:10px;height:20px;margin-left:-5px;background:#fdfdfd;border:1px solid #777}
 </style>
 </head>
 <body>
@@ -97,7 +97,7 @@ html,body{margin:0;height:100%;width:100%;position:fixed;inset:0;background:#111
     <div class="tbar"><div class="lights"><i class="x" title="Close"></i><i class="m" title="Minimize"></i><i class="z" title="Full screen"></i></div><div class="tt" id="pvT"></div></div>
     <div id="vbox"><video id="vid" playsinline preload="auto"></video>
       <div id="ctl"><div class="pp" id="pp"></div><span id="cur">0:00</span><div id="bar"><i></i><b></b></div><span id="dur">0:00</span>
-        <svg width="28" height="22" viewBox="0 0 40 26"><path d="M3 9h6l8-6v20l-8-6H3z" fill="#bdbdbd"/><path d="M22 8q3 5 0 10M27 5q5 8 0 16" fill="none" stroke="#bdbdbd" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+        <svg width="28" height="22" viewBox="0 0 40 26"><path d="M3 9h6l8-6v20l-8-6H3z" fill="#444"/><path d="M22 8q3 5 0 10M27 5q5 8 0 16" fill="none" stroke="#444" stroke-width="2.4" stroke-linecap="round"/></svg></div>
     </div>
   </div>
 </div>
@@ -137,7 +137,7 @@ function advance(){
   if(i<FILES.length-1){chainT.push(setTimeout(()=>{sel=i+1;markSel()},380));chainT.push(setTimeout(()=>openViewer(i+1),900))}
 }
 vid.addEventListener('ended',advance);
-const ppIco=()=>$('#pp').innerHTML=vid.paused?'<svg width="18" height="20" viewBox="0 0 26 30"><path d="M3 2l21 13L3 28z" fill="#cfcfcf"/></svg>':'<svg width="18" height="20" viewBox="0 0 26 30"><rect x="3" y="2" width="7" height="26" fill="#cfcfcf"/><rect x="16" y="2" width="7" height="26" fill="#cfcfcf"/></svg>';
+const ppIco=()=>$('#pp').innerHTML=vid.paused?'<svg width="18" height="20" viewBox="0 0 26 30"><path d="M3 2l21 13L3 28z" fill="#333"/></svg>':'<svg width="18" height="20" viewBox="0 0 26 30"><rect x="3" y="2" width="7" height="26" fill="#333"/><rect x="16" y="2" width="7" height="26" fill="#333"/></svg>';
 ['play','pause','loadedmetadata'].forEach(ev=>vid.addEventListener(ev,()=>{ppIco();$('#dur').textContent=mmss(vid.duration)}));
 function tick(){const d=vid.duration||0,c=vid.currentTime||0,p=d?c/d*100:0;$('#cur').textContent=mmss(c);$('#bar i').style.width=p+'%';$('#bar b').style.left=p+'%';requestAnimationFrame(tick)}
 const toggle=()=>{if(vid.paused)playVid();else vid.pause();wake()};
